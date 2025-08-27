@@ -1,0 +1,4 @@
+playwright
+tqdm
+requests
+beautifulsoup4
